@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ata_vizyon.twa",
+        "sha256_cert_fingerprints": ["ED:04:84:23:1B:90:1B:3E:40:C6:B7:03:C5:9F:DE:AD:E8:C4:A4:24:C0:41:D5:7F:36:14:73:4B:45:19:8F:00"]
+      }
+    }]
